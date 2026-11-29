@@ -493,6 +493,10 @@
     {
       "date": "2026-11-26",
       "close": 6.11
+    },
+    {
+      "date": "2026-11-27",
+      "close": 6.11
     }
   ],
   "errors": [
@@ -504,9 +508,9 @@
   "month_checks": {
     "2026-11": {
       "status": "verified",
-      "checked_on": "2026-11-27",
-      "count": 19,
-      "row_count": 19,
+      "checked_on": "2026-11-29",
+      "count": 20,
+      "row_count": 20,
       "no_trade_days": [],
       "no_trade_observations": [],
       "no_price_days": [],
@@ -530,11 +534,12 @@
         "2026-11-23",
         "2026-11-24",
         "2026-11-25",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-11-27"
       ],
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
-      "source_rows_sha256": "1e682d39630af3f53e3462007d7073227dc74686d4efbc533fa6111bf68a7356",
-      "sha256": "7ea34a4b0c7cd54e825f82fc8a3ac11ff09db57058eb8efc65e2a64fc70920c4"
+      "source_rows_sha256": "3e310c9b7291560476590db2c1fa506adf1e42f8fe2b01ea4b27ccd1abf3c380",
+      "sha256": "a0530f4b7d5b4fcd00b37fa18ef420d4624108ceb36eabb487a62210a276225b"
     },
     "2026-10": {
       "status": "verified",
@@ -572,7 +577,7 @@
     },
     "2026-09": {
       "status": "error",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-11-29",
       "reason": "TPEx rows do not cover official trading days (missing=['2026-09-10', '2026-09-11', '2026-09-14', '2026-09-15', '2026-09-16', '2026-09-17', '2026-09-18'], unexpected=[])"
     },
     "2026-08": {
@@ -720,7 +725,7 @@
       "sha256": "3bab0f68f11067631b42440d121e444344f698144e3c8dbd52de45f350f30c31"
     }
   },
-  "last_attempt": "2026-11-27T09:31:25.511318+08:00",
+  "last_attempt": "2026-11-29T16:45:54.347855+08:00",
   "validation": {
     "issues": [
       "2026-09:unverified_or_missing",
