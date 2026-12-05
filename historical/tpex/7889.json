@@ -1,0 +1,106 @@
+{
+  "code": "7889",
+  "name": "騰勢",
+  "market": "TPEx",
+  "source": "TPEx 個股日成交資訊",
+  "source_url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock",
+  "price_type": "unadjusted close",
+  "series": [
+    {
+      "date": "2026-12-01",
+      "close": 46.7
+    },
+    {
+      "date": "2026-12-02",
+      "close": 44.5
+    },
+    {
+      "date": "2026-12-03",
+      "close": 44.2
+    },
+    {
+      "date": "2026-12-04",
+      "close": 44.2
+    }
+  ],
+  "errors": [],
+  "month_checks": {
+    "2026-12": {
+      "status": "verified",
+      "checked_on": "2026-12-06",
+      "count": 4,
+      "row_count": 4,
+      "no_trade_days": [],
+      "no_trade_observations": [],
+      "no_price_days": [],
+      "no_price_observations": [],
+      "trading_days": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "trading_calendar_source": "TPEx official monthly tradingIndex API",
+      "source_rows_sha256": "f8f4eef116ad690acd8c1f430180338d18060c07eec41c84007f1cca068f9891",
+      "sha256": "cafffd2909f68ae1302129ae72d0be68b3438986b5e55aec2fa362d78e32dde5",
+      "listing_date": "2026-12-01",
+      "listing_source": "TPEx official monthly quote first-listing marker",
+      "listing_marker": {
+        "date": "2026-12-01",
+        "row": [
+          "115/12/01*",
+          "312",
+          "14,360",
+          "46.90",
+          "47.00",
+          "44.10",
+          "46.70",
+          "-0.50",
+          "173"
+        ],
+        "sha256": "ce825c24f63f3346edba0ce5ba9a247056dd4a8def0f8f248e4cc53c0e3b23a8"
+      }
+    },
+    "2026-11": {
+      "status": "not_listed",
+      "checked_on": "2026-12-06",
+      "listing_date": "2026-12-01",
+      "listing_source": "TPEx official monthly quote first-listing marker"
+    },
+    "2026-10": {
+      "status": "not_listed",
+      "checked_on": "2026-12-06",
+      "listing_date": "2026-12-01",
+      "listing_source": "TPEx official monthly quote first-listing marker"
+    },
+    "2026-09": {
+      "status": "not_listed",
+      "checked_on": "2026-12-06",
+      "listing_date": "2026-12-01",
+      "listing_source": "TPEx official monthly quote first-listing marker"
+    },
+    "2026-08": {
+      "status": "not_listed",
+      "checked_on": "2026-12-06",
+      "listing_date": "2026-12-01",
+      "listing_source": "TPEx official monthly quote first-listing marker"
+    },
+    "2026-07": {
+      "status": "not_listed",
+      "checked_on": "2026-12-06",
+      "listing_date": "2026-12-01",
+      "listing_source": "TPEx official monthly quote first-listing marker"
+    },
+    "2026-06": {
+      "status": "not_listed",
+      "checked_on": "2026-12-06",
+      "listing_date": "2026-12-01",
+      "listing_source": "TPEx official monthly quote first-listing marker"
+    }
+  },
+  "last_attempt": "2026-12-06T01:59:21.020846+08:00",
+  "validation": {
+    "issues": [],
+    "complete": true
+  }
+}
