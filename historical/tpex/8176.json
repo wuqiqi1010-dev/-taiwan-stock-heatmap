@@ -421,6 +421,22 @@
     {
       "date": "2026-09-30",
       "close": 9.76
+    },
+    {
+      "date": "2026-12-01",
+      "close": 10.85
+    },
+    {
+      "date": "2026-12-02",
+      "close": 11.0
+    },
+    {
+      "date": "2026-12-03",
+      "close": 11.7
+    },
+    {
+      "date": "2026-12-04",
+      "close": 11.7
     }
   ],
   "errors": [
@@ -436,12 +452,12 @@
   "month_checks": {
     "2026-11": {
       "status": "error",
-      "checked_on": "2026-11-28",
+      "checked_on": "2026-12-06",
       "reason": "TPEx rows do not cover official trading days (missing=['2026-11-02', '2026-11-03', '2026-11-04', '2026-11-05', '2026-11-06'], unexpected=[])"
     },
     "2026-10": {
       "status": "error",
-      "checked_on": "2026-11-28",
+      "checked_on": "2026-12-06",
       "reason": "TPEx rows do not cover official trading days (missing=['2026-10-29', '2026-10-30'], unexpected=[])"
     },
     "2026-09": {
@@ -622,9 +638,28 @@
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
       "source_rows_sha256": "772d86865449fc0ad9406a48720772aa2374118e0611ded12343e476af2358c9",
       "sha256": "f838f3d897a599b1d17102d8487295ff781ad705e7288853c65192a24a543cf4"
+    },
+    "2026-12": {
+      "status": "verified",
+      "checked_on": "2026-12-06",
+      "count": 4,
+      "row_count": 4,
+      "no_trade_days": [],
+      "no_trade_observations": [],
+      "no_price_days": [],
+      "no_price_observations": [],
+      "trading_days": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "trading_calendar_source": "TPEx official monthly tradingIndex API",
+      "source_rows_sha256": "03879c74b47be8decd3d8000e6a97c03a8db416d5cfcac764c7b91b842afd256",
+      "sha256": "e560507075ec5c18f7888c4f63b7e8ad42bf7a47d658af9e142101439fee0bf3"
     }
   },
-  "last_attempt": "2026-11-28T05:06:31.587593+08:00",
+  "last_attempt": "2026-12-06T15:29:42.070947+08:00",
   "validation": {
     "issues": [
       "2026-10:unverified_or_missing",
