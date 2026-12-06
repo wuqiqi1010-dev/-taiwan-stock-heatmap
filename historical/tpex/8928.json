@@ -573,6 +573,22 @@
     {
       "date": "2026-11-27",
       "close": 20.15
+    },
+    {
+      "date": "2026-12-01",
+      "close": 20.2
+    },
+    {
+      "date": "2026-12-02",
+      "close": 20.1
+    },
+    {
+      "date": "2026-12-03",
+      "close": 20.1
+    },
+    {
+      "date": "2026-12-04",
+      "close": 20.1
     }
   ],
   "errors": [],
@@ -833,9 +849,28 @@
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
       "source_rows_sha256": "965666b8d43944f0586a46b06a71c41d9dc490d147c66d795a85e22f866649bb",
       "sha256": "b2c52fdb0fc20c6b0c418c60aacb4efb0f33dde2546a2666f4dce02ce078e6c4"
+    },
+    "2026-12": {
+      "status": "verified",
+      "checked_on": "2026-12-07",
+      "count": 4,
+      "row_count": 4,
+      "no_trade_days": [],
+      "no_trade_observations": [],
+      "no_price_days": [],
+      "no_price_observations": [],
+      "trading_days": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "trading_calendar_source": "TPEx official monthly tradingIndex API",
+      "source_rows_sha256": "6aa3a35d27ddd9f0f8e336fe8d155fc5b643f5bbe01e5df6af83c12462ca67e9",
+      "sha256": "166204a2c0ab23b1b7b402c073bd3b08ed314b2b2f53cb8b33325bc107c7fe97"
     }
   },
-  "last_attempt": "2026-11-28T07:06:01.371947+08:00",
+  "last_attempt": "2026-12-07T01:07:22.522322+08:00",
   "validation": {
     "issues": [],
     "complete": true
