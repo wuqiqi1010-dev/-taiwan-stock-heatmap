@@ -197,6 +197,26 @@
     {
       "date": "2026-11-27",
       "close": 16.05
+    },
+    {
+      "date": "2026-12-01",
+      "close": 16.05
+    },
+    {
+      "date": "2026-12-02",
+      "close": 15.15
+    },
+    {
+      "date": "2026-12-03",
+      "close": 16.1
+    },
+    {
+      "date": "2026-12-04",
+      "close": 15.5
+    },
+    {
+      "date": "2026-12-07",
+      "close": 15.65
     }
   ],
   "errors": [],
@@ -272,7 +292,7 @@
     },
     "2026-09": {
       "status": "verified",
-      "checked_on": "2026-11-28",
+      "checked_on": "2026-12-07",
       "count": 9,
       "row_count": 9,
       "no_trade_days": [],
@@ -324,19 +344,19 @@
     },
     "2026-08": {
       "status": "not_listed",
-      "checked_on": "2026-11-28",
+      "checked_on": "2026-12-07",
       "listing_date": "2026-09-16",
       "listing_source": "TPEx official monthly quote first-listing marker"
     },
     "2026-07": {
       "status": "not_listed",
-      "checked_on": "2026-11-28",
+      "checked_on": "2026-12-07",
       "listing_date": "2026-09-16",
       "listing_source": "TPEx official monthly quote first-listing marker"
     },
     "2026-06": {
       "status": "not_listed",
-      "checked_on": "2026-11-28",
+      "checked_on": "2026-12-07",
       "listing_date": "2026-09-16",
       "listing_source": "TPEx official monthly quote first-listing marker"
     },
@@ -345,9 +365,29 @@
       "checked_on": "2026-11-28",
       "listing_date": "2026-09-16",
       "listing_source": "TPEx official monthly quote first-listing marker"
+    },
+    "2026-12": {
+      "status": "verified",
+      "checked_on": "2026-12-07",
+      "count": 5,
+      "row_count": 5,
+      "no_trade_days": [],
+      "no_trade_observations": [],
+      "no_price_days": [],
+      "no_price_observations": [],
+      "trading_days": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07"
+      ],
+      "trading_calendar_source": "TPEx official monthly tradingIndex API",
+      "source_rows_sha256": "72c494324470b6a0bca499e75f799d88648da34674a0b5a1d631dac787cdfdbf",
+      "sha256": "6d09eb3f140c3fe71ec3a4d92c920a542237ee3118ec2b0a3202cf2074e1a0d7"
     }
   },
-  "last_attempt": "2026-11-28T09:25:59.803071+08:00",
+  "last_attempt": "2026-12-07T16:06:42.281028+08:00",
   "validation": {
     "issues": [],
     "complete": true
