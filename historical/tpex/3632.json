@@ -469,6 +469,26 @@
     {
       "date": "2026-11-27",
       "close": 11.05
+    },
+    {
+      "date": "2026-12-01",
+      "close": 10.4
+    },
+    {
+      "date": "2026-12-02",
+      "close": 10.0
+    },
+    {
+      "date": "2026-12-03",
+      "close": 10.6
+    },
+    {
+      "date": "2026-12-07",
+      "close": 10.75
+    },
+    {
+      "date": "2026-12-08",
+      "close": 11.8
     }
   ],
   "errors": [
@@ -538,7 +558,7 @@
     },
     "2026-10": {
       "status": "error",
-      "checked_on": "2026-11-29",
+      "checked_on": "2026-12-09",
       "reason": "TPEx rows do not cover official trading days (missing=['2026-10-07', '2026-10-08', '2026-10-12', '2026-10-13', '2026-10-14', '2026-10-15', '2026-10-16'], unexpected=[])"
     },
     "2026-09": {
@@ -760,9 +780,39 @@
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
       "source_rows_sha256": "7d8d3cef60e80f07ae82f6cb51e67c158d5a44acbc7181d02e9ede896501f5ab",
       "sha256": "f5128ad134d40dda440b91aa0b06a507eb259c3423f9ad0581b28397c9d990f7"
+    },
+    "2026-12": {
+      "status": "verified",
+      "checked_on": "2026-12-09",
+      "count": 5,
+      "row_count": 6,
+      "no_trade_days": [],
+      "no_trade_observations": [],
+      "no_price_days": [
+        "2026-12-04"
+      ],
+      "no_price_observations": [
+        {
+          "date": "2026-12-04",
+          "volume": 2,
+          "amount": 19,
+          "trades": 46
+        }
+      ],
+      "trading_days": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08"
+      ],
+      "trading_calendar_source": "TPEx official monthly tradingIndex API",
+      "source_rows_sha256": "bad76df9b89a887ce2b8dd3155236a0223cd36614a9e31f15b07738ea4e99169",
+      "sha256": "e6445b20b3f1b944bf7ab85ae136918f272aa55181fdc2a3e0d0c7667a16267e"
     }
   },
-  "last_attempt": "2026-11-29T16:45:36.629891+08:00",
+  "last_attempt": "2026-12-09T04:25:16.385115+08:00",
   "validation": {
     "issues": [
       "2026-10:unverified_or_missing",
