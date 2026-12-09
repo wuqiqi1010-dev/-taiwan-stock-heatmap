@@ -493,6 +493,34 @@
     {
       "date": "2026-11-27",
       "close": 13.2
+    },
+    {
+      "date": "2026-12-01",
+      "close": 13.7
+    },
+    {
+      "date": "2026-12-02",
+      "close": 13.45
+    },
+    {
+      "date": "2026-12-03",
+      "close": 13.65
+    },
+    {
+      "date": "2026-12-04",
+      "close": 13.95
+    },
+    {
+      "date": "2026-12-07",
+      "close": 13.85
+    },
+    {
+      "date": "2026-12-08",
+      "close": 13.9
+    },
+    {
+      "date": "2026-12-09",
+      "close": 13.15
     }
   ],
   "errors": [
@@ -608,7 +636,7 @@
     },
     "2026-08": {
       "status": "error",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-10",
       "reason": "TPEx rows do not cover official trading days (missing=['2026-08-20', '2026-08-21', '2026-08-24', '2026-08-25', '2026-08-26', '2026-08-27', '2026-08-28'], unexpected=[])"
     },
     "2026-07": {
@@ -718,9 +746,31 @@
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
       "source_rows_sha256": "dd5155a1d4da96ae5124b543e6bd2b5645fe4077d1ad2f8506c35b104a5ff602",
       "sha256": "81122513583b4671c2cfe44b2ba92a32a7a32126481f371d2bb6c1d6a8a98149"
+    },
+    "2026-12": {
+      "status": "verified",
+      "checked_on": "2026-12-10",
+      "count": 7,
+      "row_count": 7,
+      "no_trade_days": [],
+      "no_trade_observations": [],
+      "no_price_days": [],
+      "no_price_observations": [],
+      "trading_days": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "trading_calendar_source": "TPEx official monthly tradingIndex API",
+      "source_rows_sha256": "228fe08afb4e1a254d024b73f08726f40cea07e7540b9f6eb7f7337d11db13af",
+      "sha256": "537ffd4b42823a90fae875ac9eb0ed851d4b5a29fea729a9e3a5256ac5c67930"
     }
   },
-  "last_attempt": "2026-11-30T08:13:42.030792+08:00",
+  "last_attempt": "2026-12-10T04:56:28.709038+08:00",
   "validation": {
     "issues": [
       "2026-08:unverified_or_missing",
