@@ -517,14 +517,41 @@
     {
       "date": "2026-11-27",
       "close": 16.1
-    }
-  ],
-  "errors": [
+    },
     {
-      "month": "2026-12-01",
-      "reason": "Empty TPEx monthly response; requires review"
+      "date": "2026-12-01",
+      "close": 16.85
+    },
+    {
+      "date": "2026-12-02",
+      "close": 16.35
+    },
+    {
+      "date": "2026-12-03",
+      "close": 16.65
+    },
+    {
+      "date": "2026-12-04",
+      "close": 16.3
+    },
+    {
+      "date": "2026-12-07",
+      "close": 16.0
+    },
+    {
+      "date": "2026-12-08",
+      "close": 16.4
+    },
+    {
+      "date": "2026-12-09",
+      "close": 16.65
+    },
+    {
+      "date": "2026-12-10",
+      "close": 17.0
     }
   ],
+  "errors": [],
   "month_checks": {
     "2026-11": {
       "status": "verified",
@@ -894,17 +921,32 @@
       "sha256": "6fdd9fd203e9478f89b51129bbd07b4bbf3759f0e9c59b7f1189c54a332fda11"
     },
     "2026-12": {
-      "status": "error",
-      "checked_on": "2026-12-01",
-      "reason": "Empty TPEx monthly response; requires review"
+      "status": "verified",
+      "checked_on": "2026-12-10",
+      "count": 8,
+      "row_count": 8,
+      "no_trade_days": [],
+      "no_trade_observations": [],
+      "no_price_days": [],
+      "no_price_observations": [],
+      "trading_days": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
+      ],
+      "trading_calendar_source": "TPEx official monthly tradingIndex API",
+      "source_rows_sha256": "b12f66afd2b963597f3152c41eacc7e66d7a19d1efcf85c8e505276ee30bc7fa",
+      "sha256": "15322ba24c42586db602090d8a77f70d2372ff7f114e185d0fe962b4ad0f6777"
     }
   },
-  "last_attempt": "2026-12-01T06:31:24.621032+08:00",
+  "last_attempt": "2026-12-10T17:35:58.785383+08:00",
   "validation": {
-    "issues": [
-      "2026-12:unverified_or_missing",
-      "fetch_errors"
-    ],
-    "complete": false
+    "issues": [],
+    "complete": true
   }
 }

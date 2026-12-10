@@ -545,6 +545,26 @@
     {
       "date": "2026-11-30",
       "close": 18.4
+    },
+    {
+      "date": "2026-12-01",
+      "close": 19.1
+    },
+    {
+      "date": "2026-12-02",
+      "close": 19.6
+    },
+    {
+      "date": "2026-12-03",
+      "close": 19.6
+    },
+    {
+      "date": "2026-12-09",
+      "close": 17.2
+    },
+    {
+      "date": "2026-12-10",
+      "close": 18.4
     }
   ],
   "errors": [],
@@ -866,9 +886,55 @@
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
       "source_rows_sha256": "2c8e0b90323cefd58979a91b7d1df202ac47b4c7181c198f2cca89663c5dd0bc",
       "sha256": "967e8fc8a5569ad6e42a4673db9a50af8fffd00a5d67fe3ec85e231df6bd6c97"
+    },
+    "2026-12": {
+      "status": "verified",
+      "checked_on": "2026-12-10",
+      "count": 5,
+      "row_count": 8,
+      "no_trade_days": [],
+      "no_trade_observations": [],
+      "no_price_days": [
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08"
+      ],
+      "no_price_observations": [
+        {
+          "date": "2026-12-04",
+          "volume": 0,
+          "amount": 0,
+          "trades": 4
+        },
+        {
+          "date": "2026-12-07",
+          "volume": 0,
+          "amount": 0,
+          "trades": 1
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 0,
+          "amount": 0,
+          "trades": 1
+        }
+      ],
+      "trading_days": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
+      ],
+      "trading_calendar_source": "TPEx official monthly tradingIndex API",
+      "source_rows_sha256": "f69c5b8df626a2cbce177d42427220e14905063d6d53ba385dd44a0f9a713d51",
+      "sha256": "a496c6ddcf4f8b8c52fd83f836ec59710b08b3eb4f21061fd0b515af3234c2b8"
     }
   },
-  "last_attempt": "2026-11-30T16:30:32.518929+08:00",
+  "last_attempt": "2026-12-10T17:34:31.130959+08:00",
   "validation": {
     "issues": [],
     "complete": true
