@@ -577,14 +577,41 @@
     {
       "date": "2026-11-27",
       "close": 30.8
-    }
-  ],
-  "errors": [
+    },
     {
-      "month": "2026-12-01",
-      "reason": "Empty TPEx monthly response; requires review"
+      "date": "2026-12-01",
+      "close": 32.65
+    },
+    {
+      "date": "2026-12-02",
+      "close": 32.75
+    },
+    {
+      "date": "2026-12-03",
+      "close": 34.1
+    },
+    {
+      "date": "2026-12-04",
+      "close": 35.0
+    },
+    {
+      "date": "2026-12-07",
+      "close": 32.5
+    },
+    {
+      "date": "2026-12-08",
+      "close": 33.25
+    },
+    {
+      "date": "2026-12-09",
+      "close": 33.6
+    },
+    {
+      "date": "2026-12-10",
+      "close": 34.0
     }
   ],
+  "errors": [],
   "month_checks": {
     "2026-11": {
       "status": "verified",
@@ -835,17 +862,32 @@
       "sha256": "a8f8e2102583a2a3f55718a5a838fba5ecc2b4cad28862629e81a115323a729f"
     },
     "2026-12": {
-      "status": "error",
-      "checked_on": "2026-12-01",
-      "reason": "Empty TPEx monthly response; requires review"
+      "status": "verified",
+      "checked_on": "2026-12-11",
+      "count": 8,
+      "row_count": 8,
+      "no_trade_days": [],
+      "no_trade_observations": [],
+      "no_price_days": [],
+      "no_price_observations": [],
+      "trading_days": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
+      ],
+      "trading_calendar_source": "TPEx official monthly tradingIndex API",
+      "source_rows_sha256": "2edcd268e1a8ce804286d5961c5fd8533983c7a472a0801f56f835e3c810a304",
+      "sha256": "ae7c22381af962b6a7f6f1bf3224096b2c0f9f6402ca8ccf4540451ce66dde93"
     }
   },
-  "last_attempt": "2026-12-01T06:31:38.013216+08:00",
+  "last_attempt": "2026-12-11T11:25:26.027208+08:00",
   "validation": {
-    "issues": [
-      "2026-12:unverified_or_missing",
-      "fetch_errors"
-    ],
-    "complete": false
+    "issues": [],
+    "complete": true
   }
 }

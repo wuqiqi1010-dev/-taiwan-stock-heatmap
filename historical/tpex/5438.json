@@ -577,14 +577,41 @@
     {
       "date": "2026-11-27",
       "close": 13.75
-    }
-  ],
-  "errors": [
+    },
     {
-      "month": "2026-12-01",
-      "reason": "Empty TPEx monthly response; requires review"
+      "date": "2026-12-01",
+      "close": 14.35
+    },
+    {
+      "date": "2026-12-02",
+      "close": 14.45
+    },
+    {
+      "date": "2026-12-03",
+      "close": 14.5
+    },
+    {
+      "date": "2026-12-04",
+      "close": 14.25
+    },
+    {
+      "date": "2026-12-07",
+      "close": 13.45
+    },
+    {
+      "date": "2026-12-08",
+      "close": 13.7
+    },
+    {
+      "date": "2026-12-09",
+      "close": 13.65
+    },
+    {
+      "date": "2026-12-10",
+      "close": 14.1
     }
   ],
+  "errors": [],
   "month_checks": {
     "2026-11": {
       "status": "verified",
@@ -835,17 +862,32 @@
       "sha256": "ee0497a9bd9df1dd640da8c4fb67c0a7511fa33ce92bfcffab710788979be6b3"
     },
     "2026-12": {
-      "status": "error",
-      "checked_on": "2026-12-01",
-      "reason": "Empty TPEx monthly response; requires review"
+      "status": "verified",
+      "checked_on": "2026-12-11",
+      "count": 8,
+      "row_count": 8,
+      "no_trade_days": [],
+      "no_trade_observations": [],
+      "no_price_days": [],
+      "no_price_observations": [],
+      "trading_days": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
+      ],
+      "trading_calendar_source": "TPEx official monthly tradingIndex API",
+      "source_rows_sha256": "6ec9978eded4e88164d17d6837b997b09b6705477324f5d8ed41b10f4f2fc85b",
+      "sha256": "91778273e0955e475d56eaa317d7be1cbfdd4ac021bfaf8c92a478696847ecaf"
     }
   },
-  "last_attempt": "2026-12-01T06:31:40.995619+08:00",
+  "last_attempt": "2026-12-11T11:25:35.271682+08:00",
   "validation": {
-    "issues": [
-      "2026-12:unverified_or_missing",
-      "fetch_errors"
-    ],
-    "complete": false
+    "issues": [],
+    "complete": true
   }
 }
