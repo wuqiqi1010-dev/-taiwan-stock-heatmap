@@ -545,6 +545,34 @@
     {
       "date": "2026-11-26",
       "close": 18.4
+    },
+    {
+      "date": "2026-12-01",
+      "close": 19.3
+    },
+    {
+      "date": "2026-12-03",
+      "close": 19.1
+    },
+    {
+      "date": "2026-12-04",
+      "close": 19.15
+    },
+    {
+      "date": "2026-12-07",
+      "close": 18.45
+    },
+    {
+      "date": "2026-12-08",
+      "close": 19.1
+    },
+    {
+      "date": "2026-12-10",
+      "close": 19.1
+    },
+    {
+      "date": "2026-12-11",
+      "close": 19.1
     }
   ],
   "errors": [],
@@ -862,9 +890,49 @@
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
       "source_rows_sha256": "55ebe722d74959cfa6101598660d3684fb0ea190a57ff9e8ce80e937235b8db5",
       "sha256": "94ae499db96627d97a6bf73d05c4fbb673d714c47b892ca07a12ede62c69f069"
+    },
+    "2026-12": {
+      "status": "verified",
+      "checked_on": "2026-12-12",
+      "count": 7,
+      "row_count": 9,
+      "no_trade_days": [
+        "2026-12-02",
+        "2026-12-09"
+      ],
+      "no_trade_observations": [
+        {
+          "date": "2026-12-02",
+          "volume": 0,
+          "amount": 0,
+          "trades": 0
+        },
+        {
+          "date": "2026-12-09",
+          "volume": 0,
+          "amount": 0,
+          "trades": 0
+        }
+      ],
+      "no_price_days": [],
+      "no_price_observations": [],
+      "trading_days": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "trading_calendar_source": "TPEx official monthly tradingIndex API",
+      "source_rows_sha256": "e78ba0371ec3a6192cadaf0941b5ec94a7a1b3307531e12cc5a58546b267d41c",
+      "sha256": "11a9bd8ca2b4e1fe47272d9e6e35dd1f74186f94ff83817b8f445f485691d23e"
     }
   },
-  "last_attempt": "2026-11-27T21:26:59.478127+08:00",
+  "last_attempt": "2026-12-12T19:04:51.011909+08:00",
   "validation": {
     "issues": [],
     "complete": true
