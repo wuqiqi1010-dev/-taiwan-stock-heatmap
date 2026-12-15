@@ -497,6 +497,14 @@
     {
       "date": "2026-12-04",
       "close": 68.0
+    },
+    {
+      "date": "2026-12-10",
+      "close": 66.0
+    },
+    {
+      "date": "2026-12-11",
+      "close": 66.0
     }
   ],
   "errors": [],
@@ -918,11 +926,12 @@
     },
     "2026-12": {
       "status": "verified",
-      "checked_on": "2026-12-05",
-      "count": 3,
-      "row_count": 4,
+      "checked_on": "2026-12-15",
+      "count": 5,
+      "row_count": 10,
       "no_trade_days": [
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-09"
       ],
       "no_trade_observations": [
         {
@@ -930,22 +939,57 @@
           "volume": 0,
           "amount": 0,
           "trades": 0
+        },
+        {
+          "date": "2026-12-09",
+          "volume": 0,
+          "amount": 0,
+          "trades": 0
         }
       ],
-      "no_price_days": [],
-      "no_price_observations": [],
+      "no_price_days": [
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-14"
+      ],
+      "no_price_observations": [
+        {
+          "date": "2026-12-07",
+          "volume": 0,
+          "amount": 2,
+          "trades": 1
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 0,
+          "amount": 0,
+          "trades": 1
+        },
+        {
+          "date": "2026-12-14",
+          "volume": 0,
+          "amount": 0,
+          "trades": 1
+        }
+      ],
       "trading_days": [
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14"
       ],
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
-      "source_rows_sha256": "d0ea225175f71bb871848722d510c1a652dc4afcb149949c3a912a0623aa7b10",
-      "sha256": "9664e530402159713681e3d97a41f43a7a82b57d6004633c035d58925f23b62e"
+      "source_rows_sha256": "e0694420a2c6a757794242ff1f7767a2f9652735efde1e8e97ab08bb18db8a0f",
+      "sha256": "9dcd46e68308eefaa1ea5b0fd601bce6d73bc2b1a55bd41c24824a6e587a523b"
     }
   },
-  "last_attempt": "2026-12-05T17:02:20.909316+08:00",
+  "last_attempt": "2026-12-15T13:09:19.061767+08:00",
   "validation": {
     "issues": [],
     "complete": true
