@@ -593,6 +593,30 @@
     {
       "date": "2026-12-04",
       "close": 63.6
+    },
+    {
+      "date": "2026-12-07",
+      "close": 62.4
+    },
+    {
+      "date": "2026-12-08",
+      "close": 63.0
+    },
+    {
+      "date": "2026-12-11",
+      "close": 63.0
+    },
+    {
+      "date": "2026-12-14",
+      "close": 62.0
+    },
+    {
+      "date": "2026-12-15",
+      "close": 61.8
+    },
+    {
+      "date": "2026-12-16",
+      "close": 62.2
     }
   ],
   "errors": [],
@@ -847,25 +871,49 @@
     },
     "2026-12": {
       "status": "verified",
-      "checked_on": "2026-12-06",
-      "count": 4,
-      "row_count": 4,
+      "checked_on": "2026-12-16",
+      "count": 10,
+      "row_count": 12,
       "no_trade_days": [],
       "no_trade_observations": [],
-      "no_price_days": [],
-      "no_price_observations": [],
+      "no_price_days": [
+        "2026-12-09",
+        "2026-12-10"
+      ],
+      "no_price_observations": [
+        {
+          "date": "2026-12-09",
+          "volume": 0,
+          "amount": 6,
+          "trades": 1
+        },
+        {
+          "date": "2026-12-10",
+          "volume": 0,
+          "amount": 24,
+          "trades": 6
+        }
+      ],
       "trading_days": [
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16"
       ],
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
-      "source_rows_sha256": "69feb672b5ad0696077edd53e4707787975e0e17d4adfdae866b001ecdc0b896",
-      "sha256": "bd823f7845e31090f6c9adbef43b74c4c3c1dae2382c59a07b0adae097f81c34"
+      "source_rows_sha256": "61f392736a7b33e0957dec3738892a2f0cafc3ffcda888669a774510ae410a8a",
+      "sha256": "3eee4a8549a2cbb050d658a51c0c84c973504130d766ae5d1c21ad35498ea885"
     }
   },
-  "last_attempt": "2026-12-06T15:29:51.432911+08:00",
+  "last_attempt": "2026-12-16T20:23:41.296610+08:00",
   "validation": {
     "issues": [],
     "complete": true
