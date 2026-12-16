@@ -593,6 +593,34 @@
     {
       "date": "2026-12-04",
       "close": 246.0
+    },
+    {
+      "date": "2026-12-08",
+      "close": 243.5
+    },
+    {
+      "date": "2026-12-09",
+      "close": 243.0
+    },
+    {
+      "date": "2026-12-10",
+      "close": 242.5
+    },
+    {
+      "date": "2026-12-11",
+      "close": 245.0
+    },
+    {
+      "date": "2026-12-14",
+      "close": 250.0
+    },
+    {
+      "date": "2026-12-15",
+      "close": 255.0
+    },
+    {
+      "date": "2026-12-16",
+      "close": 249.5
     }
   ],
   "errors": [],
@@ -847,25 +875,42 @@
     },
     "2026-12": {
       "status": "verified",
-      "checked_on": "2026-12-07",
-      "count": 4,
-      "row_count": 4,
+      "checked_on": "2026-12-17",
+      "count": 11,
+      "row_count": 12,
       "no_trade_days": [],
       "no_trade_observations": [],
-      "no_price_days": [],
-      "no_price_observations": [],
+      "no_price_days": [
+        "2026-12-07"
+      ],
+      "no_price_observations": [
+        {
+          "date": "2026-12-07",
+          "volume": 2,
+          "amount": 373,
+          "trades": 88
+        }
+      ],
       "trading_days": [
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16"
       ],
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
-      "source_rows_sha256": "4cae64467527ca71d052605b5f8d126c5cefcab17c536e03499e653b0146e7fd",
-      "sha256": "2150dc37683bf88d276c09fb09950062c0b0bf026d896fe621079ef0174bc6a5"
+      "source_rows_sha256": "26ea8c4f2e0fb3b24b66eb06b1af85a511b58067d1ad9948277ed1c3b2e4b1ab",
+      "sha256": "36d86de585a195ba5f7cdadad2cc6d26303d139c2d18b117992c184d57838380"
     }
   },
-  "last_attempt": "2026-12-07T07:21:01.457098+08:00",
+  "last_attempt": "2026-12-17T05:42:55.172679+08:00",
   "validation": {
     "issues": [],
     "complete": true
