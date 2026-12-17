@@ -513,6 +513,34 @@
     {
       "date": "2026-12-07",
       "close": 7.38
+    },
+    {
+      "date": "2026-12-08",
+      "close": 7.39
+    },
+    {
+      "date": "2026-12-09",
+      "close": 8.09
+    },
+    {
+      "date": "2026-12-11",
+      "close": 7.29
+    },
+    {
+      "date": "2026-12-14",
+      "close": 6.89
+    },
+    {
+      "date": "2026-12-15",
+      "close": 6.78
+    },
+    {
+      "date": "2026-12-16",
+      "close": 6.36
+    },
+    {
+      "date": "2026-12-17",
+      "close": 6.44
     }
   ],
   "errors": [],
@@ -924,26 +952,43 @@
     },
     "2026-12": {
       "status": "verified",
-      "checked_on": "2026-12-07",
-      "count": 5,
-      "row_count": 5,
+      "checked_on": "2026-12-17",
+      "count": 12,
+      "row_count": 13,
       "no_trade_days": [],
       "no_trade_observations": [],
-      "no_price_days": [],
-      "no_price_observations": [],
+      "no_price_days": [
+        "2026-12-10"
+      ],
+      "no_price_observations": [
+        {
+          "date": "2026-12-10",
+          "volume": 0,
+          "amount": 3,
+          "trades": 10
+        }
+      ],
       "trading_days": [
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17"
       ],
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
-      "source_rows_sha256": "0de2ed17162df1fc716c3f54926384653cabb6e7961c5c1873bc576cb7b71ef7",
-      "sha256": "27f3f78f4b7aa325071c62a83a56d9bd02b7aff8e21213c601436134691d0cb9"
+      "source_rows_sha256": "f605a37d347b0ef3b10ea91d348b9340a5f2b102b13e2f761e19323ba2b65422",
+      "sha256": "800fce9aaa7ae2110df42a59974b8229e2430da7cf7bcdb42f445ad70e7d8064"
     }
   },
-  "last_attempt": "2026-12-07T16:07:00.924137+08:00",
+  "last_attempt": "2026-12-17T17:49:31.088753+08:00",
   "validation": {
     "issues": [],
     "complete": true
