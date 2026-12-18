@@ -525,6 +525,34 @@
     {
       "date": "2026-12-08",
       "close": 13.1
+    },
+    {
+      "date": "2026-12-09",
+      "close": 13.25
+    },
+    {
+      "date": "2026-12-10",
+      "close": 13.8
+    },
+    {
+      "date": "2026-12-11",
+      "close": 13.5
+    },
+    {
+      "date": "2026-12-14",
+      "close": 13.7
+    },
+    {
+      "date": "2026-12-15",
+      "close": 13.2
+    },
+    {
+      "date": "2026-12-16",
+      "close": 12.55
+    },
+    {
+      "date": "2026-12-17",
+      "close": 13.2
     }
   ],
   "errors": [
@@ -571,7 +599,7 @@
     },
     "2026-10": {
       "status": "error",
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-18",
       "reason": "TPEx rows do not cover official trading days (missing=['2026-10-08', '2026-10-12', '2026-10-13', '2026-10-14', '2026-10-15', '2026-10-16'], unexpected=[])"
     },
     "2026-09": {
@@ -755,9 +783,9 @@
     },
     "2026-12": {
       "status": "verified",
-      "checked_on": "2026-12-09",
-      "count": 6,
-      "row_count": 6,
+      "checked_on": "2026-12-18",
+      "count": 13,
+      "row_count": 13,
       "no_trade_days": [],
       "no_trade_observations": [],
       "no_price_days": [],
@@ -768,14 +796,21 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17"
       ],
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
-      "source_rows_sha256": "4e227c780dc32a035f0dfce4856169d798049b1340a832abf9a1c19e96f4b7a7",
-      "sha256": "d2e20fce60dc3f1a576c411380826cb83664f7ad26a94d655220238c97f35669"
+      "source_rows_sha256": "25b581ed95139ebf0e877e0e73fb33334e05465cff13322d7764188024044818",
+      "sha256": "5c857ae2133a3bc0126b32cd1354f72c7b6c6e0b5b704690adfa8a2b1b904dae"
     }
   },
-  "last_attempt": "2026-12-09T04:25:11.538238+08:00",
+  "last_attempt": "2026-12-18T14:34:13.441303+08:00",
   "validation": {
     "issues": [
       "2026-10:unverified_or_missing",
