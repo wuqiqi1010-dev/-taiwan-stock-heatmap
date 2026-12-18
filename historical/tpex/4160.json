@@ -573,6 +573,58 @@
     {
       "date": "2026-11-27",
       "close": 33.3
+    },
+    {
+      "date": "2026-12-01",
+      "close": 32.3
+    },
+    {
+      "date": "2026-12-02",
+      "close": 32.25
+    },
+    {
+      "date": "2026-12-03",
+      "close": 32.35
+    },
+    {
+      "date": "2026-12-04",
+      "close": 31.9
+    },
+    {
+      "date": "2026-12-07",
+      "close": 31.55
+    },
+    {
+      "date": "2026-12-08",
+      "close": 31.65
+    },
+    {
+      "date": "2026-12-09",
+      "close": 31.55
+    },
+    {
+      "date": "2026-12-10",
+      "close": 31.8
+    },
+    {
+      "date": "2026-12-11",
+      "close": 31.45
+    },
+    {
+      "date": "2026-12-14",
+      "close": 31.7
+    },
+    {
+      "date": "2026-12-15",
+      "close": 31.15
+    },
+    {
+      "date": "2026-12-17",
+      "close": 30.2
+    },
+    {
+      "date": "2026-12-18",
+      "close": 30.95
     }
   ],
   "errors": [],
@@ -833,9 +885,47 @@
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
       "source_rows_sha256": "4ac82ee710ac59c88b970decbe78938363010c3a3d52e1108ed788842b822dfd",
       "sha256": "846b1140e527cb7d18bfc82049af4e00ae5a3f54ce35721bd39f5556ede3e7a2"
+    },
+    "2026-12": {
+      "status": "verified",
+      "checked_on": "2026-12-18",
+      "count": 13,
+      "row_count": 14,
+      "no_trade_days": [],
+      "no_trade_observations": [],
+      "no_price_days": [
+        "2026-12-16"
+      ],
+      "no_price_observations": [
+        {
+          "date": "2026-12-16",
+          "volume": 1,
+          "amount": 21,
+          "trades": 12
+        }
+      ],
+      "trading_days": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "trading_calendar_source": "TPEx official monthly tradingIndex API",
+      "source_rows_sha256": "f6cd36602302e7c26336a6924946c6e922759b815ee82e6a2ca9977c0b643b42",
+      "sha256": "c0576399499fbdb079b5d2e1dd0a262754e16f72bc07874d25e76934e3ecb880"
     }
   },
-  "last_attempt": "2026-11-30T01:49:57.886795+08:00",
+  "last_attempt": "2026-12-18T21:52:32.043431+08:00",
   "validation": {
     "issues": [],
     "complete": true
