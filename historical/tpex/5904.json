@@ -409,6 +409,58 @@
     {
       "date": "2026-12-01",
       "close": 70.7
+    },
+    {
+      "date": "2026-12-02",
+      "close": 70.7
+    },
+    {
+      "date": "2026-12-03",
+      "close": 70.4
+    },
+    {
+      "date": "2026-12-04",
+      "close": 69.8
+    },
+    {
+      "date": "2026-12-07",
+      "close": 69.3
+    },
+    {
+      "date": "2026-12-08",
+      "close": 69.4
+    },
+    {
+      "date": "2026-12-09",
+      "close": 68.7
+    },
+    {
+      "date": "2026-12-10",
+      "close": 70.5
+    },
+    {
+      "date": "2026-12-11",
+      "close": 67.5
+    },
+    {
+      "date": "2026-12-14",
+      "close": 63.2
+    },
+    {
+      "date": "2026-12-15",
+      "close": 60.9
+    },
+    {
+      "date": "2026-12-16",
+      "close": 59.3
+    },
+    {
+      "date": "2026-12-17",
+      "close": 60.0
+    },
+    {
+      "date": "2026-12-18",
+      "close": 59.3
     }
   ],
   "errors": [
@@ -528,12 +580,12 @@
     },
     "2026-08": {
       "status": "error",
-      "checked_on": "2026-12-01",
+      "checked_on": "2026-12-19",
       "reason": "TPEx rows do not cover official trading days (missing=['2026-08-03', '2026-08-04', '2026-08-05', '2026-08-06', '2026-08-07'], unexpected=[])"
     },
     "2026-07": {
       "status": "error",
-      "checked_on": "2026-12-01",
+      "checked_on": "2026-12-19",
       "reason": "TPEx rows do not cover official trading days (missing=['2026-07-30', '2026-07-31'], unexpected=[])"
     },
     "2026-06": {
@@ -609,22 +661,35 @@
     },
     "2026-12": {
       "status": "verified",
-      "checked_on": "2026-12-01",
-      "count": 1,
-      "row_count": 1,
+      "checked_on": "2026-12-19",
+      "count": 14,
+      "row_count": 14,
       "no_trade_days": [],
       "no_trade_observations": [],
       "no_price_days": [],
       "no_price_observations": [],
       "trading_days": [
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
       ],
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
-      "source_rows_sha256": "974321c93bb036b16ff0d61572fb3f8d18df60355429c833a7b6c1136110b1a1",
-      "sha256": "7ceae957dbd7fa70f844e87b1751c1ed6a339d47a54c7976d471231683e93ccf"
+      "source_rows_sha256": "f8c292c54227e87884903f8ac7aa6b6b3ffe32310be337fb40fbb7c9ecb7119e",
+      "sha256": "f38ac537ccae479cbad75d410538ae8a61c924b074c2f07f155250a2030effb2"
     }
   },
-  "last_attempt": "2026-12-01T19:48:51.761436+08:00",
+  "last_attempt": "2026-12-19T15:53:34.578260+08:00",
   "validation": {
     "issues": [
       "2026-07:unverified_or_missing",
