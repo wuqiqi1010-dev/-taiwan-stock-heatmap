@@ -453,6 +453,30 @@
     {
       "date": "2026-12-10",
       "close": 12.5
+    },
+    {
+      "date": "2026-12-11",
+      "close": 11.75
+    },
+    {
+      "date": "2026-12-14",
+      "close": 11.3
+    },
+    {
+      "date": "2026-12-15",
+      "close": 11.7
+    },
+    {
+      "date": "2026-12-16",
+      "close": 11.05
+    },
+    {
+      "date": "2026-12-17",
+      "close": 11.0
+    },
+    {
+      "date": "2026-12-18",
+      "close": 10.45
     }
   ],
   "errors": [
@@ -468,12 +492,12 @@
   "month_checks": {
     "2026-11": {
       "status": "error",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-19",
       "reason": "TPEx rows do not cover official trading days (missing=['2026-11-02', '2026-11-03', '2026-11-04', '2026-11-05', '2026-11-06'], unexpected=[])"
     },
     "2026-10": {
       "status": "error",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-19",
       "reason": "TPEx rows do not cover official trading days (missing=['2026-10-29', '2026-10-30'], unexpected=[])"
     },
     "2026-09": {
@@ -657,9 +681,9 @@
     },
     "2026-12": {
       "status": "verified",
-      "checked_on": "2026-12-10",
-      "count": 8,
-      "row_count": 8,
+      "checked_on": "2026-12-19",
+      "count": 14,
+      "row_count": 14,
       "no_trade_days": [],
       "no_trade_observations": [],
       "no_price_days": [],
@@ -672,14 +696,20 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
       ],
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
-      "source_rows_sha256": "edad7b0b47028c484b9054c0b92aee5291bc47798e4d25c08721b28683244491",
-      "sha256": "935c02e2f90af80e8d7461340db8051d98eb1c30f9a41d58b35bcf09359f13b1"
+      "source_rows_sha256": "aa879f0709f73d99ac346e76355fa1464e6e0a15e789e35eb5389b72a9616f02",
+      "sha256": "2fbd38a800a3ad57bb9c43adb8fdb859e2ec44ed9cd03349a48e6e90fd7246be"
     }
   },
-  "last_attempt": "2026-12-10T17:36:14.875770+08:00",
+  "last_attempt": "2026-12-19T10:08:41.874014+08:00",
   "validation": {
     "issues": [
       "2026-10:unverified_or_missing",
