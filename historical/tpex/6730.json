@@ -545,6 +545,42 @@
     {
       "date": "2026-11-26",
       "close": 30.3
+    },
+    {
+      "date": "2026-12-01",
+      "close": 30.3
+    },
+    {
+      "date": "2026-12-02",
+      "close": 30.45
+    },
+    {
+      "date": "2026-12-03",
+      "close": 30.5
+    },
+    {
+      "date": "2026-12-07",
+      "close": 30.1
+    },
+    {
+      "date": "2026-12-10",
+      "close": 30.25
+    },
+    {
+      "date": "2026-12-15",
+      "close": 30.2
+    },
+    {
+      "date": "2026-12-16",
+      "close": 30.5
+    },
+    {
+      "date": "2026-12-17",
+      "close": 30.2
+    },
+    {
+      "date": "2026-12-18",
+      "close": 31.45
     }
   ],
   "errors": [],
@@ -858,9 +894,77 @@
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
       "source_rows_sha256": "baf78c30a48cee08860b6f20afecef256a900da104c6755fdfc08ee50098a61f",
       "sha256": "c50b71de054b45c1ae22269632242f9e062f1991e893e5210c2ea6df460d0622"
+    },
+    "2026-12": {
+      "status": "verified",
+      "checked_on": "2026-12-20",
+      "count": 9,
+      "row_count": 14,
+      "no_trade_days": [
+        "2026-12-04",
+        "2026-12-09"
+      ],
+      "no_trade_observations": [
+        {
+          "date": "2026-12-04",
+          "volume": 0,
+          "amount": 0,
+          "trades": 0
+        },
+        {
+          "date": "2026-12-09",
+          "volume": 0,
+          "amount": 0,
+          "trades": 0
+        }
+      ],
+      "no_price_days": [
+        "2026-12-08",
+        "2026-12-11",
+        "2026-12-14"
+      ],
+      "no_price_observations": [
+        {
+          "date": "2026-12-08",
+          "volume": 0,
+          "amount": 1,
+          "trades": 1
+        },
+        {
+          "date": "2026-12-11",
+          "volume": 0,
+          "amount": 12,
+          "trades": 1
+        },
+        {
+          "date": "2026-12-14",
+          "volume": 0,
+          "amount": 14,
+          "trades": 1
+        }
+      ],
+      "trading_days": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "trading_calendar_source": "TPEx official monthly tradingIndex API",
+      "source_rows_sha256": "11a9b6e813591399a47814b3cd2f061c172a67e4380d59e813da7fc966ff927b",
+      "sha256": "afad0424df6a452f2086d62f33c304ea8f42b0b025b348baa3ca04450263f2f2"
     }
   },
-  "last_attempt": "2026-11-26T21:33:26.054414+08:00",
+  "last_attempt": "2026-12-20T14:18:00.850706+08:00",
   "validation": {
     "issues": [],
     "complete": true
