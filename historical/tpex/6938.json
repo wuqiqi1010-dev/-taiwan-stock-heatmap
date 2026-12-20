@@ -125,6 +125,22 @@
     {
       "date": "2026-12-14",
       "close": 108.0
+    },
+    {
+      "date": "2026-12-15",
+      "close": 106.0
+    },
+    {
+      "date": "2026-12-16",
+      "close": 98.1
+    },
+    {
+      "date": "2026-12-17",
+      "close": 107.5
+    },
+    {
+      "date": "2026-12-18",
+      "close": 113.0
     }
   ],
   "errors": [
@@ -191,39 +207,39 @@
     },
     "2026-10": {
       "status": "error",
-      "checked_on": "2026-12-15",
+      "checked_on": "2026-12-20",
       "reason": "TPEx rows do not cover official trading days (missing=['2026-10-01', '2026-10-02', '2026-10-05', '2026-10-06', '2026-10-07', '2026-10-08', '2026-10-12', '2026-10-13', '2026-10-14', '2026-10-15', '2026-10-16', '2026-10-19', '2026-10-20', '2026-10-21', '2026-10-22'], unexpected=[])"
     },
     "2026-09": {
       "status": "error",
-      "checked_on": "2026-12-15",
+      "checked_on": "2026-12-20",
       "reason": "Empty TPEx monthly response; requires review"
     },
     "2026-08": {
       "status": "error",
-      "checked_on": "2026-12-15",
+      "checked_on": "2026-12-20",
       "reason": "Empty TPEx monthly response; requires review"
     },
     "2026-07": {
       "status": "error",
-      "checked_on": "2026-12-15",
+      "checked_on": "2026-12-20",
       "reason": "Empty TPEx monthly response; requires review"
     },
     "2026-06": {
       "status": "error",
-      "checked_on": "2026-12-15",
+      "checked_on": "2026-12-20",
       "reason": "Empty TPEx monthly response; requires review"
     },
     "2026-05": {
       "status": "error",
-      "checked_on": "2026-12-15",
+      "checked_on": "2026-12-20",
       "reason": "Empty TPEx monthly response; requires review"
     },
     "2026-12": {
       "status": "verified",
-      "checked_on": "2026-12-15",
-      "count": 10,
-      "row_count": 10,
+      "checked_on": "2026-12-20",
+      "count": 14,
+      "row_count": 14,
       "no_trade_days": [],
       "no_trade_observations": [],
       "no_price_days": [],
@@ -238,14 +254,18 @@
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
       ],
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
-      "source_rows_sha256": "aeb3e15012556266b275bbf2fb1bb2fcebc337dcd36439451763823788742d6c",
-      "sha256": "601585333b53de70d6c2f8fd08e3c653d2acd6f2a2cfcb91d77f14f38cc201ab"
+      "source_rows_sha256": "c0f7cbeb1941b6d0d4d135ccca22a03209e4393e3ce017ccb3957b690486f97c",
+      "sha256": "71275e315cd158e41cc37a6602df6879c0cb7045a465c8844a99042adee26ea9"
     }
   },
-  "last_attempt": "2026-12-15T13:07:13.822038+08:00",
+  "last_attempt": "2026-12-20T21:19:06.450941+08:00",
   "validation": {
     "issues": [
       "2026-05:unverified_or_missing",
