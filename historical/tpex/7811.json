@@ -581,6 +581,30 @@
     {
       "date": "2026-12-04",
       "close": 72.0
+    },
+    {
+      "date": "2026-12-09",
+      "close": 71.2
+    },
+    {
+      "date": "2026-12-10",
+      "close": 71.5
+    },
+    {
+      "date": "2026-12-15",
+      "close": 71.5
+    },
+    {
+      "date": "2026-12-16",
+      "close": 72.0
+    },
+    {
+      "date": "2026-12-17",
+      "close": 72.0
+    },
+    {
+      "date": "2026-12-18",
+      "close": 72.0
     }
   ],
   "errors": [],
@@ -862,25 +886,67 @@
     },
     "2026-12": {
       "status": "verified",
-      "checked_on": "2026-12-06",
-      "count": 4,
-      "row_count": 4,
-      "no_trade_days": [],
-      "no_trade_observations": [],
-      "no_price_days": [],
-      "no_price_observations": [],
+      "checked_on": "2026-12-21",
+      "count": 10,
+      "row_count": 14,
+      "no_trade_days": [
+        "2026-12-07"
+      ],
+      "no_trade_observations": [
+        {
+          "date": "2026-12-07",
+          "volume": 0,
+          "amount": 0,
+          "trades": 0
+        }
+      ],
+      "no_price_days": [
+        "2026-12-08",
+        "2026-12-11",
+        "2026-12-14"
+      ],
+      "no_price_observations": [
+        {
+          "date": "2026-12-08",
+          "volume": 0,
+          "amount": 0,
+          "trades": 1
+        },
+        {
+          "date": "2026-12-11",
+          "volume": 0,
+          "amount": 0,
+          "trades": 1
+        },
+        {
+          "date": "2026-12-14",
+          "volume": 0,
+          "amount": 0,
+          "trades": 1
+        }
+      ],
       "trading_days": [
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
       ],
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
-      "source_rows_sha256": "1fa64c96ee3ba5c55679bb1de12029038ea697c471c51bf229a6d176bc8632e6",
-      "sha256": "8174d622d08adb47263ca608566b41f8e4be6a554f494cc8b522651ec73d5078"
+      "source_rows_sha256": "9bd41fa16ce43a9560df6eb5c1f443938e44f877aa3fe4d1be447e9e76c2aa9b",
+      "sha256": "dfc904a03a4e10b58cb8a5c455226d8fe62330fea5947850ca45b69c879dd042"
     }
   },
-  "last_attempt": "2026-12-06T01:58:58.698883+08:00",
+  "last_attempt": "2026-12-21T02:21:12.546333+08:00",
   "validation": {
     "issues": [],
     "complete": true

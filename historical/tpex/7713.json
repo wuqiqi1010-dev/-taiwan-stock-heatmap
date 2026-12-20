@@ -521,6 +521,38 @@
     {
       "date": "2026-12-04",
       "close": 70.8
+    },
+    {
+      "date": "2026-12-07",
+      "close": 69.8
+    },
+    {
+      "date": "2026-12-09",
+      "close": 70.5
+    },
+    {
+      "date": "2026-12-10",
+      "close": 70.5
+    },
+    {
+      "date": "2026-12-11",
+      "close": 69.9
+    },
+    {
+      "date": "2026-12-15",
+      "close": 70.2
+    },
+    {
+      "date": "2026-12-16",
+      "close": 70.5
+    },
+    {
+      "date": "2026-12-17",
+      "close": 70.6
+    },
+    {
+      "date": "2026-12-18",
+      "close": 71.0
     }
   ],
   "errors": [],
@@ -904,15 +936,29 @@
     },
     "2026-12": {
       "status": "verified",
-      "checked_on": "2026-12-06",
-      "count": 3,
-      "row_count": 4,
+      "checked_on": "2026-12-21",
+      "count": 11,
+      "row_count": 14,
       "no_trade_days": [
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-08",
+        "2026-12-14"
       ],
       "no_trade_observations": [
         {
           "date": "2026-12-03",
+          "volume": 0,
+          "amount": 0,
+          "trades": 0
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 0,
+          "amount": 0,
+          "trades": 0
+        },
+        {
+          "date": "2026-12-14",
           "volume": 0,
           "amount": 0,
           "trades": 0
@@ -924,14 +970,24 @@
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
       ],
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
-      "source_rows_sha256": "6d477762b8f44aa3cd39598e39d9804fa72df0da8e1b005a96019e715ff252c7",
-      "sha256": "e6dab4630f0fdcf205100297ad8b6256fbf44df97eb5794d1c6de18dafe1a724"
+      "source_rows_sha256": "8278c1e101b05111b5ba10c3d36d51c983ec00eda4af0d080cdf3109285fb8e3",
+      "sha256": "842665b28647c6f1f61d55644b157193dc6cfc4a437ba8ab81c2c133426f5134"
     }
   },
-  "last_attempt": "2026-12-06T01:58:13.798627+08:00",
+  "last_attempt": "2026-12-21T02:20:33.927309+08:00",
   "validation": {
     "issues": [],
     "complete": true
