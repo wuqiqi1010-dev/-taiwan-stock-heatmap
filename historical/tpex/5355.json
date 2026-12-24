@@ -477,6 +477,18 @@
     {
       "date": "2026-12-18",
       "close": 10.45
+    },
+    {
+      "date": "2026-12-21",
+      "close": 10.7
+    },
+    {
+      "date": "2026-12-22",
+      "close": 10.5
+    },
+    {
+      "date": "2026-12-23",
+      "close": 10.0
     }
   ],
   "errors": [
@@ -492,12 +504,12 @@
   "month_checks": {
     "2026-11": {
       "status": "error",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-24",
       "reason": "TPEx rows do not cover official trading days (missing=['2026-11-02', '2026-11-03', '2026-11-04', '2026-11-05', '2026-11-06'], unexpected=[])"
     },
     "2026-10": {
       "status": "error",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-24",
       "reason": "TPEx rows do not cover official trading days (missing=['2026-10-29', '2026-10-30'], unexpected=[])"
     },
     "2026-09": {
@@ -681,9 +693,9 @@
     },
     "2026-12": {
       "status": "verified",
-      "checked_on": "2026-12-19",
-      "count": 14,
-      "row_count": 14,
+      "checked_on": "2026-12-24",
+      "count": 17,
+      "row_count": 17,
       "no_trade_days": [],
       "no_trade_observations": [],
       "no_price_days": [],
@@ -702,14 +714,17 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
       ],
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
-      "source_rows_sha256": "aa879f0709f73d99ac346e76355fa1464e6e0a15e789e35eb5389b72a9616f02",
-      "sha256": "2fbd38a800a3ad57bb9c43adb8fdb859e2ec44ed9cd03349a48e6e90fd7246be"
+      "source_rows_sha256": "97d6c2388157dfd5479076b13a3d32db2c6d78110dfbec3f760643afaf20afa0",
+      "sha256": "ef01ee23ae662c0a1406757810224e8f4ddeaea9e3bf40f8a3ac08aa38a043ae"
     }
   },
-  "last_attempt": "2026-12-19T10:08:41.874014+08:00",
+  "last_attempt": "2026-12-24T11:16:21.133739+08:00",
   "validation": {
     "issues": [
       "2026-10:unverified_or_missing",
