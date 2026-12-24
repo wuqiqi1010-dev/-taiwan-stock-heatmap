@@ -461,6 +461,22 @@
     {
       "date": "2026-12-18",
       "close": 59.3
+    },
+    {
+      "date": "2026-12-21",
+      "close": 59.5
+    },
+    {
+      "date": "2026-12-22",
+      "close": 58.6
+    },
+    {
+      "date": "2026-12-23",
+      "close": 60.2
+    },
+    {
+      "date": "2026-12-24",
+      "close": 60.3
     }
   ],
   "errors": [
@@ -580,12 +596,12 @@
     },
     "2026-08": {
       "status": "error",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-25",
       "reason": "TPEx rows do not cover official trading days (missing=['2026-08-03', '2026-08-04', '2026-08-05', '2026-08-06', '2026-08-07'], unexpected=[])"
     },
     "2026-07": {
       "status": "error",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-25",
       "reason": "TPEx rows do not cover official trading days (missing=['2026-07-30', '2026-07-31'], unexpected=[])"
     },
     "2026-06": {
@@ -661,9 +677,9 @@
     },
     "2026-12": {
       "status": "verified",
-      "checked_on": "2026-12-19",
-      "count": 14,
-      "row_count": 14,
+      "checked_on": "2026-12-25",
+      "count": 18,
+      "row_count": 18,
       "no_trade_days": [],
       "no_trade_observations": [],
       "no_price_days": [],
@@ -682,14 +698,18 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
       ],
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
-      "source_rows_sha256": "f8c292c54227e87884903f8ac7aa6b6b3ffe32310be337fb40fbb7c9ecb7119e",
-      "sha256": "f38ac537ccae479cbad75d410538ae8a61c924b074c2f07f155250a2030effb2"
+      "source_rows_sha256": "bc532b935ccd632ef10f9bdfc8b03b49cfc2e2c86e1ae22d811a9afeefe796dc",
+      "sha256": "8658a904edc36695d24c411e5e1a35d83684b0be4a8a696b10d91c419dee4825"
     }
   },
-  "last_attempt": "2026-12-19T15:53:34.578260+08:00",
+  "last_attempt": "2026-12-25T01:44:13.507450+08:00",
   "validation": {
     "issues": [
       "2026-07:unverified_or_missing",
