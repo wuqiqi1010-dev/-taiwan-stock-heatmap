@@ -577,6 +577,18 @@
     {
       "date": "2026-12-18",
       "close": 80.7
+    },
+    {
+      "date": "2026-12-21",
+      "close": 83.5
+    },
+    {
+      "date": "2026-12-23",
+      "close": 81.5
+    },
+    {
+      "date": "2026-12-24",
+      "close": 81.6
     }
   ],
   "errors": [],
@@ -828,7 +840,7 @@
     },
     "2026-05": {
       "status": "verified",
-      "checked_on": "2026-12-21",
+      "checked_on": "2026-12-26",
       "count": 15,
       "row_count": 15,
       "no_trade_days": [],
@@ -880,12 +892,13 @@
     },
     "2026-12": {
       "status": "verified",
-      "checked_on": "2026-12-21",
-      "count": 9,
-      "row_count": 14,
+      "checked_on": "2026-12-26",
+      "count": 12,
+      "row_count": 18,
       "no_trade_days": [
         "2026-12-01",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-22"
       ],
       "no_trade_observations": [
         {
@@ -896,6 +909,12 @@
         },
         {
           "date": "2026-12-11",
+          "volume": 0,
+          "amount": 0,
+          "trades": 0
+        },
+        {
+          "date": "2026-12-22",
           "volume": 0,
           "amount": 0,
           "trades": 0
@@ -940,14 +959,18 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
       ],
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
-      "source_rows_sha256": "4369d9297595ae8ce0fff1b2f3476a06208d482a14c3e3e705591cf935a4daa5",
-      "sha256": "cdae6a7a52f84a089ec194cdf9c9387b978a2cf9ef592b485db63c865cfa4074"
+      "source_rows_sha256": "048408fd85ca1782f703b1b47bd37ca0653e6c6890c66647d187af41fe895e0f",
+      "sha256": "d474d0cbd047827c2018ce0b1949f5ad0f0ef857c729c81ce28b6248687b9f3a"
     }
   },
-  "last_attempt": "2026-12-21T06:22:47.405262+08:00",
+  "last_attempt": "2026-12-26T11:00:01.619673+08:00",
   "validation": {
     "issues": [],
     "complete": true
