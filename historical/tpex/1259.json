@@ -541,6 +541,22 @@
     {
       "date": "2026-12-16",
       "close": 72.5
+    },
+    {
+      "date": "2026-12-17",
+      "close": 72.8
+    },
+    {
+      "date": "2026-12-21",
+      "close": 71.1
+    },
+    {
+      "date": "2026-12-23",
+      "close": 69.4
+    },
+    {
+      "date": "2026-12-24",
+      "close": 74.8
     }
   ],
   "errors": [],
@@ -947,13 +963,15 @@
     },
     "2026-12": {
       "status": "verified",
-      "checked_on": "2026-12-17",
-      "count": 11,
-      "row_count": 12,
+      "checked_on": "2026-12-27",
+      "count": 15,
+      "row_count": 18,
       "no_trade_days": [],
       "no_trade_observations": [],
       "no_price_days": [
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-18",
+        "2026-12-22"
       ],
       "no_price_observations": [
         {
@@ -961,6 +979,18 @@
           "volume": 0,
           "amount": 15,
           "trades": 19
+        },
+        {
+          "date": "2026-12-18",
+          "volume": 1,
+          "amount": 44,
+          "trades": 11
+        },
+        {
+          "date": "2026-12-22",
+          "volume": 0,
+          "amount": 27,
+          "trades": 106
         }
       ],
       "trading_days": [
@@ -975,14 +1005,20 @@
         "2026-12-11",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
       ],
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
-      "source_rows_sha256": "14315c04632731333c1fc9fa261df3c9910483d7f77fa786e2b77b25eebc4c40",
-      "sha256": "1747b0beeae0490a77989fa77213d3f4b8415df6f60c7df2ed2fe37e921652e0"
+      "source_rows_sha256": "49be4f32ae0dd007f1c64d31fa0c5d0e3fb55f9f9dd60de9cf64143950167ca5",
+      "sha256": "4cedca6945aac9b0dc95122b3dba92016c2e0b7be242abad6112a91cb44bfb84"
     }
   },
-  "last_attempt": "2026-12-17T05:42:54.355074+08:00",
+  "last_attempt": "2026-12-27T08:45:27.725966+08:00",
   "validation": {
     "issues": [],
     "complete": true
