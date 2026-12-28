@@ -577,6 +577,18 @@
     {
       "date": "2026-12-18",
       "close": 9.17
+    },
+    {
+      "date": "2026-12-21",
+      "close": 9.14
+    },
+    {
+      "date": "2026-12-24",
+      "close": 9.14
+    },
+    {
+      "date": "2026-12-28",
+      "close": 9.14
     }
   ],
   "errors": [],
@@ -928,9 +940,9 @@
     },
     "2026-12": {
       "status": "verified",
-      "checked_on": "2026-12-18",
-      "count": 13,
-      "row_count": 14,
+      "checked_on": "2026-12-29",
+      "count": 16,
+      "row_count": 19,
       "no_trade_days": [
         "2026-12-03"
       ],
@@ -942,8 +954,24 @@
           "trades": 0
         }
       ],
-      "no_price_days": [],
-      "no_price_observations": [],
+      "no_price_days": [
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "no_price_observations": [
+        {
+          "date": "2026-12-22",
+          "volume": 0,
+          "amount": 1,
+          "trades": 4
+        },
+        {
+          "date": "2026-12-23",
+          "volume": 0,
+          "amount": 0,
+          "trades": 1
+        }
+      ],
       "trading_days": [
         "2026-12-01",
         "2026-12-02",
@@ -958,14 +986,19 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-28"
       ],
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
-      "source_rows_sha256": "509142937b0a49850b1a17f7e18d3d75f7233c2c929e5343011302073063bab6",
-      "sha256": "355c2c888ae475994c4d31a2a6fe5604252baa2cc7cc7365139af4e2bab0db65"
+      "source_rows_sha256": "5f9f78eadc90b8e7fc4cb15d92dfbaf131da09ec29713dff7ddd38414282bdd4",
+      "sha256": "432e322ecb6542f3322ca5f41817cc5610865d632b07f719db6208a72f184a18"
     }
   },
-  "last_attempt": "2026-12-18T21:55:25.343674+08:00",
+  "last_attempt": "2026-12-29T01:48:11.814096+08:00",
   "validation": {
     "issues": [],
     "complete": true
