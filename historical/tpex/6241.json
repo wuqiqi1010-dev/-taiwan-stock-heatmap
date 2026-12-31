@@ -569,6 +569,10 @@
   ],
   "errors": [
     {
+      "month": "2027-01-01",
+      "reason": "Empty TPEx monthly response; requires review"
+    },
+    {
       "month": "2026-08-01",
       "reason": "TPEx rows do not cover official trading days (missing=['2026-08-18', '2026-08-19', '2026-08-20', '2026-08-21', '2026-08-24'], unexpected=[])"
     }
@@ -680,7 +684,7 @@
     },
     "2026-08": {
       "status": "error",
-      "checked_on": "2026-12-25",
+      "checked_on": "2027-01-01",
       "reason": "TPEx rows do not cover official trading days (missing=['2026-08-18', '2026-08-19', '2026-08-20', '2026-08-21', '2026-08-24'], unexpected=[])"
     },
     "2026-07": {
@@ -823,12 +827,18 @@
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
       "source_rows_sha256": "65006cc1657292f85ed77dc655cf8b576d7ce44729b9f5758b1c4fba33a26789",
       "sha256": "f03191178761cd9f8dd85b0c9a81c61f1bb7b155abaa11246ff06e24ab27d126"
+    },
+    "2027-01": {
+      "status": "error",
+      "checked_on": "2027-01-01",
+      "reason": "Empty TPEx monthly response; requires review"
     }
   },
-  "last_attempt": "2026-12-25T06:52:56.982392+08:00",
+  "last_attempt": "2027-01-01T02:44:28.494996+08:00",
   "validation": {
     "issues": [
       "2026-08:unverified_or_missing",
+      "2027-01:unverified_or_missing",
       "fetch_errors"
     ],
     "complete": false
