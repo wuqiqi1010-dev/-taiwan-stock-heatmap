@@ -91,11 +91,16 @@
       "close": 173.5
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "month": "2027-01-01",
+      "reason": "Empty TPEx monthly response; requires review"
+    }
+  ],
   "month_checks": {
     "2026-11": {
       "status": "verified",
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "count": 3,
       "row_count": 3,
       "no_trade_days": [],
@@ -148,25 +153,25 @@
     },
     "2026-10": {
       "status": "not_listed",
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "listing_date": "2026-11-26",
       "listing_source": "TPEx official monthly quote first-listing marker"
     },
     "2026-09": {
       "status": "not_listed",
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "listing_date": "2026-11-26",
       "listing_source": "TPEx official monthly quote first-listing marker"
     },
     "2026-08": {
       "status": "not_listed",
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "listing_date": "2026-11-26",
       "listing_source": "TPEx official monthly quote first-listing marker"
     },
     "2026-07": {
       "status": "not_listed",
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "listing_date": "2026-11-26",
       "listing_source": "TPEx official monthly quote first-listing marker"
     },
@@ -214,11 +219,19 @@
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
       "source_rows_sha256": "0c6ea2fd540563e63817b15ca261f13213d3ed865d1f0fb6e87c18fe22ff2360",
       "sha256": "73688d73b5125d90e699fc683578e07cad8cc453a7694121f5191394cad47dd0"
+    },
+    "2027-01": {
+      "status": "error",
+      "checked_on": "2027-01-02",
+      "reason": "Empty TPEx monthly response; requires review"
     }
   },
-  "last_attempt": "2026-12-26T11:00:34.535308+08:00",
+  "last_attempt": "2027-01-02T07:37:13.220046+08:00",
   "validation": {
-    "issues": [],
-    "complete": true
+    "issues": [
+      "2027-01:unverified_or_missing",
+      "fetch_errors"
+    ],
+    "complete": false
   }
 }

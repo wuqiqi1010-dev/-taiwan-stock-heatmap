@@ -643,7 +643,12 @@
       "close": 86.4
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "month": "2027-01-01",
+      "reason": "Empty TPEx monthly response; requires review"
+    }
+  ],
   "month_checks": {
     "2026-11": {
       "status": "verified",
@@ -943,11 +948,19 @@
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
       "source_rows_sha256": "0ef08388385f21db646ee87b226d5315ab8890092ee8b2d57705689b79fff466",
       "sha256": "3b97d8708c4f394cd12977893747f79a9cb190e7d952e4f33dc2292fce8a3fb6"
+    },
+    "2027-01": {
+      "status": "error",
+      "checked_on": "2027-01-02",
+      "reason": "Empty TPEx monthly response; requires review"
     }
   },
-  "last_attempt": "2026-12-26T10:59:26.657922+08:00",
+  "last_attempt": "2027-01-02T07:36:09.378079+08:00",
   "validation": {
-    "issues": [],
-    "complete": true
+    "issues": [
+      "2027-01:unverified_or_missing",
+      "fetch_errors"
+    ],
+    "complete": false
   }
 }

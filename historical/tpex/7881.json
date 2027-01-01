@@ -1,0 +1,127 @@
+{
+  "code": "7881",
+  "name": "科明",
+  "market": "TPEx",
+  "source": "TPEx 個股日成交資訊",
+  "source_url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock",
+  "price_type": "unadjusted close",
+  "series": [
+    {
+      "date": "2026-12-29",
+      "close": 50.9
+    },
+    {
+      "date": "2026-12-30",
+      "close": 53.0
+    },
+    {
+      "date": "2026-12-31",
+      "close": 55.6
+    }
+  ],
+  "errors": [
+    {
+      "month": "2027-01-01",
+      "reason": "Empty TPEx monthly response; requires review"
+    }
+  ],
+  "month_checks": {
+    "2027-01": {
+      "status": "error",
+      "checked_on": "2027-01-02",
+      "reason": "Empty TPEx monthly response; requires review"
+    },
+    "2026-12": {
+      "status": "verified",
+      "checked_on": "2027-01-02",
+      "count": 3,
+      "row_count": 3,
+      "no_trade_days": [],
+      "no_trade_observations": [],
+      "no_price_days": [],
+      "no_price_observations": [],
+      "trading_days": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "trading_calendar_source": "TPEx official monthly tradingIndex API",
+      "source_rows_sha256": "c2e03eb2ed131b279a89ab5f3d34a27233aa1452273d9ecadf6dcd9fed748781",
+      "sha256": "dba0b26b326977722ba1633f062a9b7bfc641a0c21b0c8de4a45979a9abc1c69",
+      "listing_date": "2026-12-29",
+      "listing_source": "TPEx official monthly quote first-listing marker",
+      "listing_marker": {
+        "date": "2026-12-29",
+        "row": [
+          "115/12/29*",
+          "646",
+          "32,185",
+          "47.00",
+          "52.50",
+          "47.00",
+          "50.90",
+          "5.75",
+          "573"
+        ],
+        "sha256": "459a092c6a088505546fd6953d99abe1c69280c04f15894fb0be1ddadb8f1e26"
+      }
+    },
+    "2026-11": {
+      "status": "not_listed",
+      "checked_on": "2027-01-02",
+      "listing_date": "2026-12-29",
+      "listing_source": "TPEx official monthly quote first-listing marker"
+    },
+    "2026-10": {
+      "status": "not_listed",
+      "checked_on": "2027-01-02",
+      "listing_date": "2026-12-29",
+      "listing_source": "TPEx official monthly quote first-listing marker"
+    },
+    "2026-09": {
+      "status": "not_listed",
+      "checked_on": "2027-01-02",
+      "listing_date": "2026-12-29",
+      "listing_source": "TPEx official monthly quote first-listing marker"
+    },
+    "2026-08": {
+      "status": "not_listed",
+      "checked_on": "2027-01-02",
+      "listing_date": "2026-12-29",
+      "listing_source": "TPEx official monthly quote first-listing marker"
+    },
+    "2026-07": {
+      "status": "not_listed",
+      "checked_on": "2027-01-02",
+      "listing_date": "2026-12-29",
+      "listing_source": "TPEx official monthly quote first-listing marker"
+    }
+  },
+  "last_attempt": "2027-01-02T07:37:45.910232+08:00",
+  "validation": {
+    "issues": [
+      "2027-01:unverified_or_missing",
+      "fetch_errors"
+    ],
+    "complete": false
+  }
+}

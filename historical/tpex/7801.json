@@ -25,15 +25,36 @@
     {
       "date": "2026-12-24",
       "close": 76.0
+    },
+    {
+      "date": "2026-12-28",
+      "close": 68.4
+    },
+    {
+      "date": "2026-12-29",
+      "close": 68.0
+    },
+    {
+      "date": "2026-12-30",
+      "close": 74.8
+    },
+    {
+      "date": "2026-12-31",
+      "close": 82.2
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "month": "2027-01-01",
+      "reason": "Empty TPEx monthly response; requires review"
+    }
+  ],
   "month_checks": {
     "2026-12": {
       "status": "verified",
-      "checked_on": "2026-12-26",
-      "count": 5,
-      "row_count": 5,
+      "checked_on": "2027-01-02",
+      "count": 9,
+      "row_count": 9,
       "no_trade_days": [],
       "no_trade_observations": [],
       "no_price_days": [],
@@ -56,11 +77,15 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
       ],
       "trading_calendar_source": "TPEx official monthly tradingIndex API",
-      "source_rows_sha256": "71ca894720a05170ee6fbdf98a2d7909821d5e129d89ec8811d35945f2c9a0da",
-      "sha256": "b330a6b2759a005b87d5eec02d507ea51abb156bea03f9de3b93855a08b95636",
+      "source_rows_sha256": "167eefff9fb5cce96a27fa21913ea33e39c03c4aba2df5db68bdef14267337bb",
+      "sha256": "a2f851da485a2034b852d220f6b879342b48b4c815580f6e6124fdb99601974a",
       "listing_date": "2026-12-18",
       "listing_source": "TPEx official monthly quote first-listing marker",
       "listing_marker": {
@@ -81,31 +106,31 @@
     },
     "2026-11": {
       "status": "not_listed",
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "listing_date": "2026-12-18",
       "listing_source": "TPEx official monthly quote first-listing marker"
     },
     "2026-10": {
       "status": "not_listed",
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "listing_date": "2026-12-18",
       "listing_source": "TPEx official monthly quote first-listing marker"
     },
     "2026-09": {
       "status": "not_listed",
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "listing_date": "2026-12-18",
       "listing_source": "TPEx official monthly quote first-listing marker"
     },
     "2026-08": {
       "status": "not_listed",
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "listing_date": "2026-12-18",
       "listing_source": "TPEx official monthly quote first-listing marker"
     },
     "2026-07": {
       "status": "not_listed",
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "listing_date": "2026-12-18",
       "listing_source": "TPEx official monthly quote first-listing marker"
     },
@@ -114,11 +139,19 @@
       "checked_on": "2026-12-26",
       "listing_date": "2026-12-18",
       "listing_source": "TPEx official monthly quote first-listing marker"
+    },
+    "2027-01": {
+      "status": "error",
+      "checked_on": "2027-01-02",
+      "reason": "Empty TPEx monthly response; requires review"
     }
   },
-  "last_attempt": "2026-12-26T10:59:34.563586+08:00",
+  "last_attempt": "2027-01-02T07:36:20.813094+08:00",
   "validation": {
-    "issues": [],
-    "complete": true
+    "issues": [
+      "2027-01:unverified_or_missing",
+      "fetch_errors"
+    ],
+    "complete": false
   }
 }
